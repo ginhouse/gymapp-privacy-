@@ -1,4 +1,4 @@
-# GymApp Privacy Policy
+# GymApp Privacy Policy 
 
 _Last updated: May 2026_
 
